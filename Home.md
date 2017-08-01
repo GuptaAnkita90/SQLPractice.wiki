@@ -14,6 +14,6 @@ c. can not be used in insert or update statement
 
 Syntax for computed column:
 Alter table Table1
-Add Column_Name Column_Type AS (Comp1,Comp2) PERSISTED(optional - if wants to make it as persisted column or not)
+Add Column_Name Column_Type AS (Comp1*Comp2) PERSISTED(optional - if wants to make it as persisted column or not)
 
  
